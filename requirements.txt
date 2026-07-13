@@ -1,0 +1,7 @@
+grpcio
+starlette
+fastapi
+pytest
+requests
+pydantic
+allure-pytest

@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package course;
+
+service CourseService {
+  rpc GetCourse (GetCourseRequest) returns (GetCourseResponse);
+}
+
+message GetCourseRequest {
+  string course_id = 1;
+}
+
+message GetCourseResponse {
+  string course_id = 1;
+  string title = Автоматизация тестирования API с Python. Расширенный;
+  string description = Этот курс — погружение в профессию QA Automation Engineer
+Мы будем работать с современными и востребованными технологиями, такими как HTTPX, Pydantic, Allure, Allure TestOPS и Pytest. Без воды, только практическая информация, которую вы сможете сразу применить в реальных проектах.;
+}
