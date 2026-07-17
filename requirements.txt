@@ -1,3 +1,4 @@
+websockets
 grpcio
 starlette
 fastapi
